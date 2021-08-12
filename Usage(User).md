@@ -10,3 +10,5 @@
 
 ## Search:
 ### usage: ` kpm search <params> `
+### params:
+* [-id]: ` ... -id <id> ` => Search query which should be used for listing matches.
